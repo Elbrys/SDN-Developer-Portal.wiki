@@ -5,6 +5,7 @@ The SDN Developer Portal is a sandbox environment to get you writing Software De
 This Wiki provides the most up to date information for working with it.  Get started with these steps:
 
 1. [Create a free account on SDN Developer Portal](http://sdn-developer.elbrys.com/)
+1. On your SDN Developer Portal select a controller distribution and click 'Start' to get your SDN controller running.
 1. [[Connect one or more network devices to your SDN Developer Portal|Connect-Network-Device]]
 1. [[Try out a sample application on your connected network device(s)|Try-Sample-Applications]]
 1. [Get inspired by other applications built using SDN Developer Portal](http://dev.elbrys.com/?page_id=169)
