@@ -1,4 +1,4 @@
-The Elbrys SDN Developer Portal wants everyone to benefit from each other's issues, questions and answers.  To that end we are using existing sites for providing answers.  You may select your favorite site below and post your question.  We are watching these and will answer you asap.
+The Elbrys SDN Developer Portal wants everyone to benefit from each other's issues, questions and answers.  To that end we are using existing sites for providing answers.  You may select your favorite site below and post your question.  We are watching these and will answer you asap.  
 
 ### StackOverflow
 1.  Go to [StackOverflow](http://stackoverflow.com/)
